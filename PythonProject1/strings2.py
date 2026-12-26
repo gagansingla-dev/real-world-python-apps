@@ -1,24 +1,20 @@
+
+
 parrot = "Norwegian Blue"
 
-print(len(parrot))
+print(parrot[-4:-2])
+print(parrot[-4:12])
 
-print(parrot[3])
 
-print(parrot[13 - len(parrot)])
-print(parrot[0 - len(parrot)])
+print(parrot[0:6:2])
 
-print(parrot[0:6])
+print(parrot[::])
 
-print(parrot[3:5])
+number = "9,223;372:854 775"
 
-print(parrot[0:9])
+separators = number[1::4]
 
-print(parrot[:9])
+print(separators)
 
-print(parrot[10:14])
-
-print(parrot[10:])
-
-print(parrot[:])
-
-print(parrot[:6] + parrot[6:])
+values = "".join(char if char not in separators else " " for char in number).split()
+print([int(val) for val in values])
