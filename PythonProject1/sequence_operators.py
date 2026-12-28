@@ -13,3 +13,13 @@ print(test_string)
 
 # default separator is space
 print("Hello", "World", 123)
+
+# string multiplication
+print("Hello " * 5)
+
+print("Hello " * 5 + str(4))
+
+today = "friday"
+print("day" in "today")     # True
+print("fri" in "today")     # True
+print("thur" in "today")    # True
