@@ -1,1 +1,3 @@
-print("Enter todo: ")
+prompt = "Enter a todo: "
+text = input(prompt)
+print(text)
